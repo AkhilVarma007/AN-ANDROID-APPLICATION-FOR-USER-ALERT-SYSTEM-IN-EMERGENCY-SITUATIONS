@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "367173380491",
+    "project_id": "user-alert-system-in-emergency",
+    "storage_bucket": "user-alert-system-in-emergency.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367173380491:android:57715d4e208b782924678e",
+        "android_client_info": {
+          "package_name": "com.example.useralert"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "367173380491-homfpqprnocilnffj77r28aurqcvujrl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV4O89QwY3ZLuzQ1jih-Ur-sK7btzD-c8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "367173380491-homfpqprnocilnffj77r28aurqcvujrl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367173380491:android:a37355fe7d7c185c24678e",
+        "android_client_info": {
+          "package_name": "com.example.useralert.ui"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "367173380491-homfpqprnocilnffj77r28aurqcvujrl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV4O89QwY3ZLuzQ1jih-Ur-sK7btzD-c8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "367173380491-homfpqprnocilnffj77r28aurqcvujrl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

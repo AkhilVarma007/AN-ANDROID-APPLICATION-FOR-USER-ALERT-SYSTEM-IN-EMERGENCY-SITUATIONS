@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- SOS BUTTON -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="USER ALERT "
+        android:textColor="@color/sos_red"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="73dp"
+        android:layout_height="56dp"
+        app:srcCompat="@drawable/emergrncylogo" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSOS"
+        android:layout_width="match_parent"
+        android:layout_height="63dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/sos_red_bg"
+        android:text="Emergency!"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Vibrate Button -->
+
+    <!--    <Button-->
+
+    <!-- settings Button -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="57dp"
+        android:layout_height="68dp"
+        app:srcCompat="@drawable/settingslogo" />
+
+    <Button
+        android:id="@+id/btnConects"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/txt2"
+        android:text="Settings"
+        android:textColor="@color/white" />
+
+    <!-- contacts BUTTON -->
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="57dp"
+        android:layout_height="68dp"
+        app:srcCompat="@drawable/contectslogo" />
+
+    <Button
+        android:id="@+id/btnSettings"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:backgroundTint="@color/black"
+        android:text="Contacts"
+        android:textColor="@color/white" />
+
+</LinearLayout>
